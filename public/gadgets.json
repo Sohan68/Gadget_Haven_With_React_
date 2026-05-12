@@ -1,0 +1,459 @@
+[
+  {
+    "product_id": 1,
+    "product_title": "MacBook Air M2",
+    "product_image": "https://i.ibb.co/DfmbspD4/photo-1517336714731-489689fd1ca8.jpg",
+    "category": "MacBook",
+    "price": 1099,
+    "description": "Lightweight Apple laptop.",
+    "specification": [
+      "CPU: Apple M2",
+      "RAM: 8GB",
+      "ROM: 256GB SSD",
+      "Display: 13.6-inch Retina",
+      "Battery: 5000mAh",
+      "GPU: 8-core"
+    ],
+    "availability": true,
+    "rating": 4.9,
+    "brand": "Apple",
+    "model": "M2"
+  },
+  {
+    "product_id": 2,
+    "product_title": "Asus ROG Strix",
+    "product_image": "https://i.ibb.co.com/5gz4RPFp/photo-1496181133206-80ce9b88a853-w-300-h-200-fit-crop.jpg",
+    "category": "Laptops",
+    "price": 1500,
+    "description": "Gaming laptop.",
+    "specification": [
+      "CPU: Intel i7 13th",
+      "RAM: 16GB",
+      "ROM: 1TB SSD",
+      "Display: 15.6-inch 144Hz",
+      "Battery: 6000mAh",
+      "GPU: RTX 4060"
+    ],
+    "availability": true,
+    "rating": 4.7,
+    "brand": "Asus",
+    "model": "ROG Strix"
+  },
+  {
+    "product_id": 3,
+    "product_title": "Pixel 10 Pro Fold",
+    "product_image": "https://i.ibb.co.com/Jjvc2kPY/vh-Wz-JI7-EGBq-M6f-OEPH0-H9-OLEJa-KR8dt2ay-Hg-GUscyps-N7x-QPG0g-MEe-Ppno-X4kb-Sw-Emi-Yjj-Jit-Nt-NJqo-S0.png",
+    "category": "Phones",
+    "price": 1799,
+    "description": "Google flagship foldable phone (expected model).",
+    "specification": [
+      "CPU: Google Tensor (next-gen, expected)",
+      "RAM: 16GB (expected)",
+      "ROM: 256GB / 512GB (expected)",
+      "Display: Foldable OLED ~7.6\" main + ~6.3\" cover (expected)",
+      "Battery: ~5000mAh (estimated)",
+      "Camera: Triple rear camera system (expected)",
+      "Build: Foldable premium glass & metal frame",
+      "OS: Android (latest version expected)"
+    ],
+    "availability": true,
+    "rating": 4.7,
+    "brand": "Google",
+    "model": "Pixel 10 Pro Fold (expected)"
+  },
+  {
+    "product_id": 4,
+    "product_title": "Dell XPS 13",
+    "product_image": "https://i.ibb.co.com/27JCrR4Q/photo-1593642632823-8f785ba67e45.jpg",
+    "category": "Laptops",
+    "price": 999,
+    "description": "Ultrabook.",
+    "specification": [
+      "CPU: Intel i7",
+      "RAM: 16GB",
+      "ROM: 512GB SSD",
+      "Display: 13.4-inch",
+      "Battery: 5500mAh",
+      "GPU: Iris Xe"
+    ],
+    "availability": true,
+    "rating": 4.6,
+    "brand": "Dell",
+    "model": "XPS 13"
+  },
+
+  {
+    "product_id": 5,
+    "product_title": "MacBook Pro 16",
+    "product_image": "https://i.ibb.co.com/Rkb1Z89X/photo-1603302576837-37561b2e2302.jpg",
+    "category": "MacBook",
+    "price": 2499,
+    "description": "Large screen Mac.",
+    "specification": [
+      "CPU: Apple M3 Max",
+      "RAM: 32GB",
+      "ROM: 1TB SSD",
+      "Display: 16-inch",
+      "Battery: 7000mAh",
+      "GPU: 30-core"
+    ],
+    "availability": true,
+    "rating": 5.0,
+    "brand": "Apple",
+    "model": "M3 Max"
+  },
+  {
+    "product_id": 6,
+    "product_title": "OnePlus Pad Go 2",
+    "product_image": "https://i.ibb.co.com/4nQJCKhD/Pasted-image.png",
+    "category": "Tablet",
+    "price": 899,
+    "description": "Mid-range Android tablet designed for entertainment, study, and multitasking with a smooth display and long battery life.",
+    "specification": [
+      "CPU: MediaTek Dimensity 7300 Ultra",
+      "RAM: 8GB",
+      "ROM: 128GB / 256GB",
+      "Display: 12.1-inch IPS LCD, 2.8K resolution, 120Hz",
+      "Battery: 10050mAh",
+      "Charging: 33W fast charging",
+      "Camera: 8MP rear + 8MP front",
+      "OS: Android 16 (OxygenOS)",
+      "Connectivity: Wi-Fi 6 / 5G (variant dependent)",
+      "Audio: Quad speakers with Dolby support"
+    ],
+    "availability": true,
+    "rating": 4.6,
+    "brand": "OnePlus",
+    "model": "Pad Go 2"
+  },
+  {
+    "product_id": 7,
+    "product_title": "Boat Watch",
+    "product_image": "https://i.ibb.co.com/h1fYVQgV/image.png",
+    "category": "Smart Watches",
+    "price": 99,
+    "description": "Budget watch.",
+    "specification": [
+      "CPU: Basic",
+      "RAM: 512MB",
+      "ROM: 4GB",
+      "Display: LCD",
+      "Battery: 300mAh",
+      "Sensors: Steps"
+    ],
+    "availability": true,
+    "rating": 4.3,
+    "brand": "Boat",
+    "model": "Wave"
+  },
+
+  {
+    "product_id": 8,
+    "product_title": "Infinix Hot 60 Pro+",
+    "product_image": "https://i.ibb.co.com/hFyrxgg9/image.png",
+    "category": "Phones",
+    "price": 499,
+    "description": "Budget-friendly smartphone designed for daily use, social media, and light gaming with smooth performance and long battery life.",
+    "specification": [
+      "CPU: MediaTek Helio G99 (or similar)",
+      "RAM: 8GB (Expandable RAM support)",
+      "ROM: 128GB / 256GB",
+      "Display: 6.78-inch FHD+ IPS LCD, 120Hz",
+      "Battery: 5000mAh",
+      "Charging: 33W fast charging",
+      "Camera: 50MP AI Dual Camera",
+      "Front Camera: 8MP",
+      "OS: Android 14 (XOS UI)",
+      "Features: Side fingerprint, face unlock, gaming mode",
+      "Build: Plastic body with slim design"
+    ],
+    "availability": true,
+    "rating": 4.4,
+    "brand": "Infinix",
+    "model": "Hot 60 Pro+"
+  },
+  {
+    "product_id": 9,
+    "product_title": "JBL Flip 6",
+    "product_image": "https://i.ibb.co.com/QjPPN4VG/Mu2qu-N4r-Dmyqv-Kx0c-Thx0k-Uz-Ou-QAND3-R3-QYg-Qb6-X4-e9-O9cyf-IUi-GQe-Lq0fy2tj-FMH2-NQzv6oht-S358-R01-N7v2t.png",
+    "category": "Accessories",
+    "price": 49,
+    "description": "Speaker.",
+    "specification": [
+      "CPU: Audio chip",
+      "RAM: N/A",
+      "ROM: N/A",
+      "Display: None",
+      "Battery: 12h",
+      "Feature: Blutooth"
+    ],
+    "availability": true,
+    "rating": 4.6,
+    "brand": "JBL",
+    "model": "Flip 6"
+  },
+
+  {
+    "product_id": 10,
+    "product_title": "Acer Nitro 5",
+    "product_image": "https://i.ibb.co.com/F40CQw2X/photo-1588872657578-7efd1f1555ed.jpg",
+    "category": "Laptops",
+    "price": 1100,
+    "description": "Gaming laptop.",
+    "specification": [
+      "CPU: Intel i5",
+      "RAM: 16GB",
+      "ROM: 512GB SSD",
+      "Display: 15.6 144Hz",
+      "Battery: 5200mAh",
+      "GPU: RTX 3050"
+    ],
+    "availability": true,
+    "rating": 4.5,
+    "brand": "Acer",
+    "model": "Nitro 5"
+  },
+
+  {
+    "product_id": 11,
+    "product_title": "Samsung Galaxy S24",
+    "product_image": "https://i.ibb.co.com/BH0H5bys/photo-1610945265064-0e34e5519bbf.jpg",
+    "category": "Phones",
+    "price": 999,
+    "description": "Flagship.",
+    "specification": [
+      "CPU: Snapdragon 8 Gen 3",
+      "RAM: 12GB",
+      "ROM: 256GB",
+      "Display: 6.7 AMOLED 120Hz",
+      "Battery: 5000mAh",
+      "Camera: 50MP"
+    ],
+    "availability": true,
+    "rating": 4.7,
+    "brand": "Samsung",
+    "model": "S24"
+  },
+  {
+    "product_id": 12,
+    "product_title": "MacBook Pro M2",
+    "product_image": "https://i.ibb.co.com/4n3C4MnR/photo-1611186871348-b1ce696e52c9.jpg",
+    "category": "MacBook",
+    "price": 1799,
+    "description": "Pro performance.",
+    "specification": [
+      "CPU: Apple M2",
+      "RAM: 16GB",
+      "ROM: 512GB SSD",
+      "Display: 14-inch",
+      "Battery: 5800mAh",
+      "GPU: 10-core"
+    ],
+    "availability": true,
+    "rating": 4.8,
+    "brand": "Apple",
+    "model": "M2 Pro"
+  },
+
+  {
+    "product_id": 13,
+    "product_title": "OnePlus 13",
+    "product_image": "https://i.ibb.co.com/LXbpf4SC/Screenshot-from-2026-04-20-19-47-19.png",
+    "category": "Phones",
+    "price": 799,
+    "description": "Flagship OnePlus smartphone with top-tier performance, improved camera system, and ultra-smooth display for power users and gamers.",
+    "specification": [
+      "CPU: Snapdragon 8 Gen 4",
+      "RAM: 12GB / 16GB LPDDR5X",
+      "ROM: 256GB / 512GB / 1TB UFS 4.0",
+      "Display: 6.82-inch LTPO AMOLED, 120Hz, QHD+",
+      "Resolution: 3168 × 1440 pixels",
+      "Battery: 5400mAh silicon-carbon battery",
+      "Charging: 100W wired + 50W wireless",
+      "Camera: Triple 50MP (Sony main sensor + Ultra-wide + Telephoto)",
+      "Front Camera: 32MP",
+      "OS: Android 15 (OxygenOS)",
+      "Build: Glass back + aluminum frame",
+      "Protection: Gorilla Glass Victus 2",
+      "Water Resistance: IP68",
+      "Features: Hasselblad camera tuning, AI enhancement, in-display fingerprint"
+    ],
+    "availability": true,
+    "rating": 4.7,
+    "brand": "OnePlus",
+    "model": "OnePlus 13"
+  },
+  {
+    "product_id": 14,
+    "product_title": "Blisbond Crescent Watch",
+    "product_image": "https://i.ibb.co.com/WpdhSSXn/image.png",
+    "category": "Smart Watches",
+    "price": 299,
+    "description": "Stylish smart watch designed for fitness tracking, health monitoring, and daily smart notifications.",
+    "specification": [
+      "CPU: Dual-core wearable chipset (low power optimized)",
+      "RAM: 1GB",
+      "ROM: 8GB",
+      "Display: 1.5-inch AMOLED Always-On Display",
+      "Battery: 400mAh (up to 5–7 days backup)",
+      "Sensors: Heart Rate, SpO2, Sleep Tracking, Step Counter",
+      "Connectivity: Bluetooth 5.3",
+      "Features: Call & message notification, fitness tracking, sports modes",
+      "Water Resistance: IP67 splash resistant",
+      "Compatibility: Android & iOS support"
+    ],
+    "availability": true,
+    "rating": 4.6,
+    "brand": "Blisbond",
+    "model": "Crescent Watch"
+  },
+  {
+    "product_id": 15,
+    "product_title": "Pixel 9 Pro XL",
+    "product_image": "https://i.ibb.co.com/tPHTLg4F/image.png",
+    "category": "Phones",
+    "price": 600,
+    "description": "Premium flagship smartphone with advanced AI camera system, smooth performance, and clean Android experience.",
+    "specification": [
+      "CPU: Google Tensor G4",
+      "RAM: 12GB LPDDR5X",
+      "ROM: 256GB / 512GB UFS 4.0",
+      "Display: 6.8-inch LTPO OLED, QHD+ 120Hz",
+      "Battery: 5050mAh",
+      "Charging: 45W fast charging + wireless charging",
+      "Camera: Triple 50MP (Main + Ultra-wide + Telephoto)",
+      "Front Camera: 12MP",
+      "OS: Android 15 (Pixel UI)",
+      "Features: AI photo enhancement, Magic Eraser, Face Unlock",
+      "Build: Glass back + aluminum frame",
+      "Water Resistance: IP68"
+    ],
+    "availability": true,
+    "rating": 4.4,
+    "brand": "Google",
+    "model": "Pixel 9 Pro XL"
+  },
+  {
+    "product_id": 16,
+    "product_title": "Apple Watch Series 9",
+    "product_image": "https://i.ibb.co.com/7JhtjXSn/image.png",
+    "category": "Smart Watches",
+    "price": 399,
+    "description": "Smartwatch.",
+    "specification": [
+      "CPU: S9",
+      "RAM: 2GB",
+      "ROM: 32GB",
+      "Display: 1.9 OLED",
+      "Battery: 400mAh",
+      "Sensors: ECG"
+    ],
+    "availability": true,
+    "rating": 4.8,
+    "brand": "Apple",
+    "model": "Series 9"
+  },
+  {
+    "product_id": 17,
+    "product_title": "MacBook Pro 16-inch",
+    "product_image": "https://i.ibb.co.com/s90J1nKW/photo-1593642702821-c8da6771f0c6.jpg",
+    "category": "Laptop",
+    "price": 2499,
+    "description": "High-performance Apple laptop designed for professional work, programming, and creative tasks.",
+    "specification": [
+      "CPU: Apple M2 Pro / M3 Pro (expected variant)",
+      "RAM: 16GB / 32GB unified memory",
+      "ROM: 512GB / 1TB SSD",
+      "Display: 16-inch Liquid Retina XDR",
+      "Battery: Up to 20 hours usage",
+      "Graphics: Integrated Apple GPU (16–19 core)",
+      "Ports: Thunderbolt 4, HDMI, SD card slot",
+      "OS: macOS (latest version)",
+      "Build: Premium aluminum unibody"
+    ],
+    "availability": true,
+    "rating": 4.8,
+    "brand": "Apple",
+    "model": "MacBook Pro 16-inch"
+  },
+
+  {
+    "product_id": 18,
+    "product_title": "Fitbit Charge 5",
+    "product_image": "https://i.ibb.co.com/wFD27NsM/photo-1575311373937-040b8e1fd5b6.jpg",
+    "category": "Smart Watches",
+    "price": 179,
+    "description": "Fitness band.",
+    "specification": [
+      "CPU: Basic",
+      "RAM: 1GB",
+      "ROM: 8GB",
+      "Display: AMOLED",
+      "Battery: 350mAh",
+      "Sensors: HR"
+    ],
+    "availability": true,
+    "rating": 4.5,
+    "brand": "Fitbit",
+    "model": "Charge 5"
+  },
+  {
+    "product_id": 19,
+    "product_title": "Sony WH-CH520",
+    "product_image": "https://i.ibb.co.com/8V69XR5/photo-1583394838336-acd977736f90.jpg",
+    "category": "Accessories",
+    "price": 999,
+    "description": "Budget Headphone",
+    "specification": [
+      "brand : Sony WH-CH520",
+      "Noise:No Noise cancellation",
+      "Battery: 50h+ backup",
+      "Sound: High quality vibe"
+    ],
+    "availability": true,
+    "rating": 4.7,
+    "brand": "Sony",
+    "model": "WH-CH520"
+  },
+  {
+    "product_id": 20,
+    "product_title": "Noise ColorFit",
+    "product_image": "https://i.ibb.co.com/4wW4kcwk/photo-1546868871-7041f2a55e12.jpg",
+    "category": "Smart Watches",
+    "price": 89,
+    "description": "Cheap watch.",
+    "specification": [
+      "CPU: Basic",
+      "RAM: 512MB",
+      "ROM: 4GB",
+      "Display: LCD",
+      "Battery: 300mAh",
+      "Sensors: HR"
+    ],
+    "availability": true,
+    "rating": 4.2,
+    "brand": "Noise",
+    "model": "ColorFit"
+  },
+
+  {
+    "product_id": 21,
+    "product_title": "Logitech MX Master 3",
+    "product_image": "https://i.ibb.co.com/pjFP5Tfd/JB4-Aq-J7-Dojv-Thh35u-AFMqm-Bf-EW3-Pl1-TUHe1o9-JPJ-Nyyj-Or2-Sj-EFk-Q5-QNANV1znf6-Do-c0xffffff-rj.jpg",
+    "category": "Accessories",
+    "price": 99,
+    "description": "Mouse.",
+    "specification": [
+      "CPU: Sensor",
+      "RAM: N/A",
+      "ROM: N/A",
+      "Display: None",
+      "Battery: 500mAh",
+      "Connectivity: BT"
+    ],
+    "availability": true,
+    "rating": 4.9,
+    "brand": "Logitech",
+    "model": "MX Master 3"
+  }
+]
