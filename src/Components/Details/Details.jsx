@@ -38,7 +38,6 @@ const Details = () => {
   };
   return (
     <div className="">
-      {/* <title>{product_title} </title> */}
       <div className="w-full bg-[#9538E2] ">
         <div className="md:w-3/5 lg:w-1/2 mx-auto p-8 pb-48 md:pb-60 xl:pb-80 justify-items-center ">
           <h2 className=" card-title font-bold text-3xl text-white ">
